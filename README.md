@@ -1,4 +1,4 @@
-# Deriverse Analytics Dashboard
+# Analytics Dashboard
 
 A comprehensive trading analytics solution for Deriverse - featuring portfolio analysis, trading journal, and performance metrics with Solana blockchain integration.
 
