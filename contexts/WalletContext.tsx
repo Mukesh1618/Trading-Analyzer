@@ -108,7 +108,7 @@ export function WalletProvider({ children }: { children: ReactNode }) {
     connectionTimeoutRef.current = setTimeout(() => {
       console.log("Connection timeout - resetting state");
       setConnecting(false);
-    }, 15000); // 15 second timeout
+    }, 10000); // 10 second timeout
 
     try {
       let wallet: any = null;
